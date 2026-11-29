@@ -1,8 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.cliffface.gr/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/de/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/fr/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/es/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/el/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/bg/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/ru/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
+  </url>
+  <url>
+    <loc>https://www.cliffface.gr/zh/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.cliffface.gr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.cliffface.gr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.cliffface.gr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.cliffface.gr/es/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.cliffface.gr/el/"/>
+    <xhtml:link rel="alternate" hreflang="bg" href="https://www.cliffface.gr/bg/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.cliffface.gr/ru/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.cliffface.gr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cliffface.gr/"/>
   </url>
   <url>
     <loc>https://www.cliffface.gr/floor-plan.pdf</loc>
