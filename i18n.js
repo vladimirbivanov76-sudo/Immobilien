@@ -1,8 +1,8 @@
-/* Translations for Lefkada Cliffface Properties. Edit the texts here; keys match data-i18n attributes in index.html. */
+/* Translations for Cliff Face. Edit the texts here; keys match data-i18n attributes in index.html. */
 window.I18N = {
  "en": {
-  "meta.title": "Lefkada Cliffface Properties | Find Your Place in the Ionian",
-  "meta.desc": "Discover property opportunities, holiday homes and life in Lefkada, Greece with Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Find Your Place in the Ionian",
+  "meta.desc": "Discover property opportunities, holiday homes and life in Lefkada, Greece with Cliff Face.",
   "menu": "Menu",
   "nav.island": "The Island",
   "nav.approach": "Our Approach",
@@ -167,8 +167,8 @@ window.I18N = {
   "cookie.settings": "Cookie settings"
  },
  "de": {
-  "meta.title": "Lefkada Cliffface Properties | Ihr Zuhause im Ionischen Meer",
-  "meta.desc": "Entdecken Sie Immobilien, Ferienhäuser und das Leben auf Lefkada, Griechenland, mit Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Ihr Zuhause im Ionischen Meer",
+  "meta.desc": "Entdecken Sie Immobilien, Ferienhäuser und das Leben auf Lefkada, Griechenland, mit Cliff Face.",
   "menu": "Menü",
   "nav.island": "Die Insel",
   "nav.approach": "Unser Ansatz",
@@ -333,8 +333,8 @@ window.I18N = {
   "cookie.settings": "Cookie-Einstellungen"
  },
  "el": {
-  "meta.title": "Lefkada Cliffface Properties | Η θέση σας στο Ιόνιο",
-  "meta.desc": "Ανακαλύψτε ακίνητα, εξοχικές κατοικίες και τη ζωή στη Λευκάδα με τη Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Η θέση σας στο Ιόνιο",
+  "meta.desc": "Ανακαλύψτε ακίνητα, εξοχικές κατοικίες και τη ζωή στη Λευκάδα με την Cliff Face.",
   "menu": "Μενού",
   "nav.island": "Το νησί",
   "nav.approach": "Η προσέγγισή μας",
@@ -499,8 +499,8 @@ window.I18N = {
   "cookie.settings": "Ρυθμίσεις cookies"
  },
  "fr": {
-  "meta.title": "Lefkada Cliffface Properties | Votre place dans la mer Ionienne",
-  "meta.desc": "Découvrez des biens immobiliers, des maisons de vacances et la vie à Leucade, en Grèce, avec Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Votre place dans la mer Ionienne",
+  "meta.desc": "Découvrez des biens immobiliers, des maisons de vacances et la vie à Leucade, en Grèce, avec Cliff Face.",
   "menu": "Menu",
   "nav.island": "L'île",
   "nav.approach": "Notre approche",
@@ -665,8 +665,8 @@ window.I18N = {
   "cookie.settings": "Paramètres des cookies"
  },
  "es": {
-  "meta.title": "Lefkada Cliffface Properties | Su lugar en el mar Jónico",
-  "meta.desc": "Descubra propiedades, casas de vacaciones y la vida en Léucade, Grecia, con Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Su lugar en el mar Jónico",
+  "meta.desc": "Descubra propiedades, casas de vacaciones y la vida en Léucade, Grecia, con Cliff Face.",
   "menu": "Menú",
   "nav.island": "La isla",
   "nav.approach": "Nuestro enfoque",
@@ -831,8 +831,8 @@ window.I18N = {
   "cookie.settings": "Configuración de cookies"
  },
  "ru": {
-  "meta.title": "Lefkada Cliffface Properties | Ваше место на Ионическом море",
-  "meta.desc": "Недвижимость, дома для отдыха и жизнь на острове Лефкада, Греция, с Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Ваше место на Ионическом море",
+  "meta.desc": "Недвижимость, дома для отдыха и жизнь на острове Лефкада, Греция, с Cliff Face.",
   "menu": "Меню",
   "nav.island": "Остров",
   "nav.approach": "Наш подход",
@@ -997,8 +997,8 @@ window.I18N = {
   "cookie.settings": "Настройки cookie"
  },
  "bg": {
-  "meta.title": "Lefkada Cliffface Properties | Вашето място в Йонийско море",
-  "meta.desc": "Открийте имоти, ваканционни домове и живота на остров Лефкада, Гърция, с Lefkada Cliffface Properties.",
+  "meta.title": "Cliff Face | Вашето място в Йонийско море",
+  "meta.desc": "Открийте имоти, ваканционни домове и живота на остров Лефкада, Гърция, с Cliff Face.",
   "menu": "Меню",
   "nav.island": "Островът",
   "nav.approach": "Нашият подход",
@@ -1163,8 +1163,8 @@ window.I18N = {
   "cookie.settings": "Настройки на бисквитките"
  },
  "zh": {
-  "meta.title": "Lefkada Cliffface Properties | 您在爱奥尼亚海的家",
-  "meta.desc": "通过 Lefkada Cliffface Properties 探索希腊莱夫卡达岛的房产、度假屋与生活。",
+  "meta.title": "Cliff Face | 您在爱奥尼亚海的家",
+  "meta.desc": "通过 Cliff Face 探索希腊莱夫卡达岛的房产、度假屋与生活。",
   "menu": "菜单",
   "nav.island": "岛屿",
   "nav.approach": "我们的理念",
