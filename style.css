@@ -283,3 +283,8 @@ h3 { font-size: 16px; font-weight: 600; margin: 13px 0 7px; }
   .cookie-btn { flex: 1; }
 }
 .site-footer a[href^="mailto"] { color: var(--ink); font-weight: 700; }
+
+/* To Pournari */
+.project-copy p + p { margin-top: 14px; }
+.gallery-pair .gallery-item a { aspect-ratio: 3 / 2; }
+@media (min-width: 701px) { .gallery-pair { grid-template-columns: 1fr 1fr; } }
